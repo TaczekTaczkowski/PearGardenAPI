@@ -3,6 +3,7 @@
   "productName": "PearGardenAPI",
   "version": "0.1.0",
   "description": "Pikselowy ogród, w którym agenci są gruszkami z taczkami",
+  "license": "MIT",
   "private": true,
   "main": "out/main/index.js",
   "scripts": {

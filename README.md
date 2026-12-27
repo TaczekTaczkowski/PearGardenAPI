@@ -267,6 +267,10 @@ skrypty/skrot.ps1         skrót na pulpicie
 
 ## Licencje i użytek
 
+Kod jest otwarty, na licencji [MIT](LICENSE): możesz go używać, zmieniać i rozdawać, jeśli zostawisz treść licencji z podpisem autora. Dostajesz go bez gwarancji, a autor nie odpowiada za szkody.
+
+**Prośba autora:** nie używaj tego kodu, żeby szkodzić ludziom, autorowi ani Anthropic. Korzystanie z Claude podlega też [zasadom Anthropic](https://www.anthropic.com/legal/aup), a licencja tego kodu ich nie zmienia. Nie podawaj swojej wersji za produkt autora ani Anthropic.
+
 Rozmowa głosowa pobiera program [whisper.cpp](https://github.com/ggml-org/whisper.cpp) i model Whisper, oba na licencji MIT.
 
 Aplikacja działa tylko z własnym kluczem API i nie oferuje logowania claude.ai. To nie jest oficjalny produkt Anthropic, Roblox ani Blockbench.
